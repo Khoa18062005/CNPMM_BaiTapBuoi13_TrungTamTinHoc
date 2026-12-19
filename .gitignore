@@ -1,6 +1,14 @@
 # Local result / submission outputs
 result/
 
+# Local AI / agent tooling folders
+.agent/
+.agents/
+.claude/
+.codex/
+.gemini/
+.impeccable/
+
 # OS & Editor
 .DS_Store
 Thumbs.db
