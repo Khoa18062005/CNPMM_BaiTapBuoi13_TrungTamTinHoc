@@ -13,8 +13,6 @@ server/
 ├── eslint.config.js
 ├── render.yaml
 ├── package.json
-├── docs/
-│   └── Buoi13_TrainingCenter.postman_collection.json
 ├── tests/
 │   └── api.test.js
 └── src/
@@ -63,9 +61,8 @@ npm run format:check   # Kiểm tra định dạng bằng Prettier
 
 ## 5. Kiểm thử bằng Postman
 
-1. Mở Postman -> **Import** file `docs/Buoi13_TrainingCenter.postman_collection.json`.
-2. Khi test local: giữ biến `baseUrl = http://localhost:3000`.
-3. Sau khi deploy Render: đổi biến `baseUrl = https://<ten-service-cua-ban>.onrender.com` và chạy lại toàn bộ collection.
+1. Mở Postman -> **Import** file `Buoi13_TrainingCenter.postman_collection.json` (trong thư mục `result/`).
+2. Biến `baseUrl` mặc định trỏ tới URL Render (`https://cnpmm-baitapbuoi13-trungtamtinhoc.onrender.com`); khi test local chỉ cần đổi thành `http://localhost:3000`.
 
 ## 6. Triển khai lên Render
 
